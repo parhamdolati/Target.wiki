@@ -10,7 +10,7 @@ If you do not change the game mode, some of the previous record will be returned
 You can also see the top users of the game by connecting to the Internet. 
 
 [Download from "Bazar"](https://cafebazaar.ir/app/com.ParhamDolati.TargetO)
+![Gameplay](https://user-images.githubusercontent.com/40209008/159270207-d344af83-dcdf-43c5-8b28-2286cd066842.jpg)
+![Leaderbord](https://user-images.githubusercontent.com/40209008/159270214-569a75d8-9395-425b-83c7-b7a2de873114.jpg)
+![Menu](https://user-images.githubusercontent.com/40209008/159270216-f8193791-321c-4e05-9412-195fe1462d3a.jpg)
 
-![Screenshot](https://s.cafebazaar.ir/images/upload/screenshot/com.ParhamDolati.TargetO-260764052239.jpg)
-![Screenshot](https://s.cafebazaar.ir/images/upload/screenshot/com.ParhamDolati.TargetO-666504146318.jpg)
-![Screenshot](https://s.cafebazaar.ir/images/upload/screenshot/com.ParhamDolati.TargetO-233031032985.jpg)
