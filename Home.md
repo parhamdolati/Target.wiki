@@ -1,4 +1,4 @@
-** This game may destroy your nerves **
+**This game may destroy your nerves!**
 
 
 Choose one of 3 modes: comfortable, normal and hard and play. By clicking on the screen of the phone, the ball is fired towards the target, which should not hit the rotating obstacles.
